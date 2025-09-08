@@ -1,0 +1,1 @@
+D:\netCore_demo\LapShop\Domains\obj\Debug\net8.0\staticwebassets.build.json
